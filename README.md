@@ -21,3 +21,12 @@ Experience the project live here: [login-page-bay-ten.vercel.app](https://login-
 1. **Clone the repository:**
    ```bash
    git clone [https://github.com/ShikshaVerma-28/Login-Page.git](https://github.com/ShikshaVerma-28/Login-Page.git)
+   ```
+
+2. **Navigate to the directory:**
+   ```bash
+   cd Login-Page
+   ```
+   
+3. **Run the project:**
+   Open index.html directly in your browser.
